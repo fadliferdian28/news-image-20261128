@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
 [![rank](https://make.fun/badge/news-image-20261128/fadliferdian28/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard)
-[![reward](https://make.fun/badge/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/fadliferdian28/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
 A single-sheet morning-edition front page summing up the world's news of
 **Saturday 28 November 2026** — 43 stories across Asia & Pacific, Europe &
